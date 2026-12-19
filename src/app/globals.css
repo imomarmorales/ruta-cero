@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-manrope: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-inter: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background-color: #f4f6f2;
+  color: #172a27;
+  font-family: var(--font-inter);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-manrope);
+}
+
+@layer components {
+  .rc-primary-action {
+    @apply inline-flex min-h-[52px] items-center justify-center gap-2 rounded-xl bg-lima px-4 py-3 font-bold text-bosque transition-colors hover:bg-[#DAFF9E] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-bosque disabled:cursor-not-allowed disabled:bg-bosque/10 disabled:text-tinta/65 motion-reduce:transition-none;
+  }
+
+  .rc-route-surface {
+    background-color: #102e2b;
+    background-image: radial-gradient(ellipse at 110% 85%, #245144 0%, transparent 70%);
+  }
+}
+
+@keyframes rc-route-progress {
+  from { transform: scaleX(var(--rc-previous-progress)); }
+  to { transform: scaleX(1); }
+}
+
+@keyframes rc-payment-pulse {
+  from { opacity: 0.85; transform: scale(0.72); }
+  to { opacity: 0; transform: scale(1.12); }
+}
+
+@keyframes rc-draw-route {
+  0% { stroke-dashoffset: 380; }
+  65%, 100% { stroke-dashoffset: 0; }
+}
+
+.rc-route-line {
+  stroke-dasharray: 380;
+  stroke-dashoffset: 0;
+  animation: rc-draw-route 4.2s ease-out infinite alternate;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rc-route-line {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+}
