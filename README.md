@@ -3,10 +3,33 @@
   <h1>Ruta Cero</h1>
   <p><strong>Repartos con cobro por CoDi o efectivo, seguimiento de entregas y corte de caja por ruta.</strong></p>
   <p>Hackatón México 2026 · Next.js 15 · TypeScript · Supabase · CoDi con Pey</p>
-  <p><a href="#recorrido">Recorrido</a> · <a href="#inicio-local">Inicio local</a> · <a href="#configuración">Configuración</a> · <a href="#pruebas">Pruebas</a></p>
+  <p><a href="#capturas">Capturas</a> · <a href="#recorrido">Recorrido</a> · <a href="#inicio-local">Inicio local</a> · <a href="#configuración">Configuración</a> · <a href="#pruebas">Pruebas</a></p>
 </div>
 
 Al terminar el reparto, ¿cuánto efectivo debe entregar el conductor? Ruta Cero separa el dinero cobrado por banco, el efectivo recibido y los pedidos que siguen pendientes de entrega.
+
+## Capturas
+
+Vistas de la demo del hackatón con datos ficticios. Selecciona una imagen para ampliarla.
+
+<p align="center">
+  <a href="docs/capturas/jornada.png"><img src="docs/capturas/jornada.png" width="100%" alt="El panel de administración separa los cobros por CoDi del efectivo por liquidar." /></a>
+  <br />
+  <em>El panel de administración separa los cobros por CoDi del efectivo por liquidar.</em>
+</p>
+
+<p align="center">
+  <a href="docs/capturas/ruta.png"><img src="docs/capturas/ruta.png" width="32%" alt="El repartidor consulta la siguiente parada y los pedidos pendientes." /></a>
+  <a href="docs/capturas/pedido.png"><img src="docs/capturas/pedido.png" width="32%" alt="En cada pedido registra el cobro y confirma la entrega por separado." /></a>
+  <br />
+  <em>Desde el móvil, el repartidor consulta la ruta y abre cada pedido para registrar el cobro y la entrega.</em>
+</p>
+
+<p align="center">
+  <a href="docs/capturas/cierre.png"><img src="docs/capturas/cierre.png" width="100%" alt="Al cerrar la ruta, el sistema compara el efectivo recibido con el esperado." /></a>
+  <br />
+  <em>Al cerrar la ruta, el sistema compara el efectivo recibido con el esperado.</em>
+</p>
 
 ## Recorrido
 
